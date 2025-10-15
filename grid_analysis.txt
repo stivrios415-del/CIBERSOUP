@@ -1,0 +1,39 @@
+Cuadrícula 12x12:
+
+E M Y P L B Z C X P S U
+G O N L P H V E K E S Z
+I N L L Z E A M Q Z F F
+C N I P T M R V B D G X
+I F P H U V T A E H Y C
+F J I S S K P V W V T K
+R A T R J I C Q R L P I
+A Y F Z E S H A C U A L
+D O Z S L W M P B N E M
+O H A Y I D A R I S T N
+V A X T M I C L R W A P
+S L D W Y Y C X L X S W
+
+Letras en secuencia:
+EMYPLBZCXPSUGONLPHVEKESZINLLZEAMQZFFCNIPTMRVBDGXIFPHUVTAEHYCFJISSKPVWVTKRATRJICQRLPIAYFZESHACUALDOZSLWMPBNEMOHAYIDARISTNVAXTMICLRWAPSLDWYYCXLXSW
+
+Palabras a buscar:
+1. FIREWALL
+2. MALWARE
+3. PHISHING
+4. CIFRADO
+5. BACKUP
+
+Análisis:
+- BACKUP: Buscando B-A-C-K-U-P
+  Fila 8 (índice 7): D O Z S L W M P B N E M
+  Posición de B: columna 8
+  Verificando hacia arriba: B(8,8) -> A(7,8) -> C(6,8) -> K(5,8) -> U(4,8) -> P(3,8)
+  
+  Fila 7: A Y F Z E S H A C U A L
+  Fila 6: R A T R J I C Q R L P I
+  Fila 5: F J I S S K P V W V T K
+  Fila 4: I F P H U V T A E H Y C
+  Fila 3: C N I P T M R V B D G X
+  
+  ¡BACKUP está en vertical hacia arriba desde fila 8, columna 8!
+  Posiciones: B(8,8), A(7,8), C(6,8), K(5,8), U(4,8), P(3,8)
